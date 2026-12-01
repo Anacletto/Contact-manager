@@ -1,7 +1,7 @@
 typedef struct Agenda* agenda;
 
-void Inserir();
-void Remover(char name[]);
-contacto* Pesquisar(char name[]);
-void Listar(); // Lista todos
-void Liberar(); // Libera todos
+void Inserir(Agenda *lista,);
+void Remover(Agenda *lista,char name[]);
+contacto* Pesquisar(Agenda *lista,char name[]);
+void Listar(Agenda *lista,); // Lista todos
+void Liberar(Agenda *lista,); // Libera todos
